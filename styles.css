@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-left: 100px;
+}
+
+.conteudo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.texto {
+    width: 600px;
+
+}
+
+h1 {
+    color: #000;
+    font-weight: 900;
+    font-size: 70px;
+
+}
+
+span {
+    color: #017543;
+}
+
+p {
+    font-size: 16px;
+
+}
+
+button {
+    background: #017543;
+    color: #fff;
+    border-radius: 40px;
+    border: none;
+    margin-top: 30px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+    
+
+
+button:hover{  
+    background: #02be6d; 
+padding: 15px;
+}
+
+   
+.imagem {
+    width: 340px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 250px;
+    
+}
+
+.menu {
+   display: flex;
+justify-content: center;
+
+}
+
+.botao-menu {
+width: 80px;
+cursor: pointer;
+margin: 10px;
+transition: 0.5s;
+
+}
+
+.botao-menu:hover {
+    transform: translateY(-30px);
+}
+
+.circulo {
+    background-color: #017543;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(700px at right 750px);
+    z-index: -1;
+
+}
